@@ -8,7 +8,7 @@ after completing a task, give a blunt report of the most tedious, unnecessary, i
 
 ## [tldr](skills/tldr/SKILL.md)
 
-trigger when the user says "catch up" or "catch me up". review an existing thread and its related work, determine what remains to be done, and provide a concise status update.
+trigger when the user says "tldr", "catch up" or "catch me up". review an existing thread and its related work, determine what remains to be done, and provide a concise status update.
 
 ## [lucid](skills/lucid/SKILL.md)
 
