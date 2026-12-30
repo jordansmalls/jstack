@@ -25,7 +25,7 @@ Do not ask the user to repeat information already available in context.
 1. Review the thread and identify the most meaningful completed work.
 2. Look beyond the immediate task for architectural improvements, performance gains, reduced complexity, reliability, automation, developer experience, and product impact.
 3. Identify two or three worthwhile accomplishments.
-4. Write each accomplishment as a resume-ready bullet using XYZ formatting where possible: Accomplished X, measured by Y, by doing Z.
+4. Write each accomplishment as a resume-ready bullet using XYZ formatting where possible: Accomplished X, measured by Y, by doing Z. Don't use code snippets, commit numbers, or text unfit for a resume. It should be composed of plain language.
 5. Explain briefly why each accomplishment is valuable, including its engineering or business impact.
 6. Identify meaningful tradeoffs, limitations, or compromises.
 7. Verify every claim against available evidence. Never invent metrics, outcomes, or impact.
